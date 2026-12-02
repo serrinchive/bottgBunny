@@ -41,8 +41,8 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 WELCOME_IMAGE = os.path.join(BASE_DIR, "1.jpg")
 
 # ====== НАСТРОЙКИ ======
-BOT_TOKEN = "8062677431:AAE3il3EfJDl0rbr9leLkfSMaPGtnEh5a_Y"
-GROUP_CHAT_ID = -1003963616777  # <-- замени на свой
+BOT_TOKEN = "777"
+GROUP_CHAT_ID = -777  # <-- замени на свой
 PRODUCTS = [
     "NOS 4 л (7000₽)",
     "NOS 5 л (8000₽)",
